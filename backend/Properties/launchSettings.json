@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ContactosHNC": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" },
+      "applicationUrl": "https://localhost:49180;http://localhost:49181"
+    }
+  }
+}
