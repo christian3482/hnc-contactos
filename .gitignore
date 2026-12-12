@@ -1,0 +1,25 @@
+# .NET / Visual Studio
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# React
+node_modules/
+frontend/dist/
+
+# Build del frontend (se genera con "npm run build")
+backend/wwwroot/
+
+# Secretos, llaves y datos personales (NUNCA al repositorio)
+.env
+*.local.json
+secrets.json
+backend/App_Data/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
